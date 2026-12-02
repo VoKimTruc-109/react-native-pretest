@@ -4,7 +4,7 @@
 
 - **Họ và tên:** Võ Kim Trúc
 - **Mã sinh viên:** CDCNTT18A31
-- **Lớp:** CD-CNTT18A
+- **Lớp:** CĐ-CNTT18A
 - **Môi trường phát triển:** Expo Snack
 - **Ngôn ngữ:** JavaScript
 - **Loại ứng dụng:** React Native
